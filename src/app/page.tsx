@@ -77,23 +77,23 @@ export default function LandingPage() {
       ]}
       mediaItems={[
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg?_wi=1",
           imageAlt: "Luxury dining setting",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp4fib0v.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp4fib0v.jpg?_wi=1",
           imageAlt: "Cocktail bar ambiance",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp5j928a.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp5j928a.jpg?_wi=1",
           imageAlt: "Sports lounge view",
         },
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-hetx5j2p.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-hetx5j2p.jpg?_wi=1",
           imageAlt: "Chef-prepared signature meal",
         },
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/dining-sitting-furniture-set-cafe-restaurant-with-light-colors-big-windows_114579-1522.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/dining-sitting-furniture-set-cafe-restaurant-with-light-colors-big-windows_114579-1522.jpg?_wi=1",
           imageAlt: "Modern interior design",
         },
       ]}
@@ -109,7 +109,7 @@ export default function LandingPage() {
       description="Zaya & Ryan’s blends upscale dining with vibrant lounge energy to create one of Abuja’s most exciting destinations."
       subdescription="From brunch dates to late-night celebrations, every visit is designed to impress."
       icon={Sparkles}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg?_wi=2"
       mediaAnimation="slide-up"
     />
   </div>
@@ -131,9 +131,9 @@ export default function LandingPage() {
           ],
           reverse: false,
           media: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp4fib0v.jpg",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp4fib0v.jpg?_wi=2",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg?_wi=3",
           imageAlt: "User provided image",
         },
         {
@@ -147,9 +147,9 @@ export default function LandingPage() {
           ],
           reverse: true,
           media: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp5j928a.jpg",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp5j928a.jpg?_wi=2",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-hetx5j2p.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-hetx5j2p.jpg?_wi=2",
           imageAlt: "User provided image",
         },
         {
@@ -163,9 +163,9 @@ export default function LandingPage() {
           ],
           reverse: false,
           media: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-wqtk7p0h.jpg",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-wqtk7p0h.jpg?_wi=1",
           },
-          imageSrc: "http://img.b2bpic.net/free-photo/dining-sitting-furniture-set-cafe-restaurant-with-light-colors-big-windows_114579-1522.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/dining-sitting-furniture-set-cafe-restaurant-with-light-colors-big-windows_114579-1522.jpg?_wi=2",
           imageAlt: "User provided image",
         },
       ]}
@@ -185,37 +185,37 @@ export default function LandingPage() {
           id: "1",
           name: "Tomahawk Steak",
           price: "₦133,500",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg?_wi=4",
         },
         {
           id: "2",
           name: "Boss-Man Combo Platter",
           price: "₦159,000",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp4fib0v.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp4fib0v.jpg?_wi=3",
         },
         {
           id: "3",
           name: "Chicken Alfredo",
           price: "₦28,000",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp5j928a.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp5j928a.jpg?_wi=3",
         },
         {
           id: "4",
           name: "Grilled Salmon",
           price: "₦52,000",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-hetx5j2p.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-hetx5j2p.jpg?_wi=3",
         },
         {
           id: "5",
           name: "Jolly Combo Platter",
           price: "₦75,000",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-wqtk7p0h.jpg",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-wqtk7p0h.jpg?_wi=2",
         },
         {
           id: "6",
           name: "Challenge Burger",
           price: "₦80,000",
-          imageSrc: "http://img.b2bpic.net/free-photo/dining-sitting-furniture-set-cafe-restaurant-with-light-colors-big-windows_114579-1522.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/dining-sitting-furniture-set-cafe-restaurant-with-light-colors-big-windows_114579-1522.jpg?_wi=3",
         },
       ]}
       title="Signature Menu"
@@ -359,7 +359,7 @@ export default function LandingPage() {
           required: true,
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg?_wi=5"
     />
   </div>
 
