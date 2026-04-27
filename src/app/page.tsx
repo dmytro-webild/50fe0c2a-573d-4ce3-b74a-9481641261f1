@@ -13,7 +13,7 @@ import PricingCardOne from '@/components/sections/pricing/PricingCardOne';
 import ProductCardThree from '@/components/sections/product/ProductCardThree';
 import TestimonialAboutCard from '@/components/sections/about/TestimonialAboutCard';
 import TestimonialCardFifteen from '@/components/sections/testimonial/TestimonialCardFifteen';
-import { Award, MapPin, Sparkles, Star, Tv, Utensils } from "lucide-react";
+import { Award, MapPin, Sparkles, Star, Tv, Utensils, PartyPopper } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -34,25 +34,15 @@ export default function LandingPage() {
       <NavbarStyleFullscreen
       navItems={[
         {
-          name: "Home",
-          id: "hero",
-        },
+          name: "Home",          id: "hero"},
         {
-          name: "Menu",
-          id: "menu",
-        },
+          name: "Menu",          id: "menu"},
         {
-          name: "About",
-          id: "about",
-        },
+          name: "About",          id: "about"},
         {
-          name: "Gallery",
-          id: "gallery",
-        },
+          name: "Gallery",          id: "gallery"},
         {
-          name: "Contact",
-          id: "contact",
-        },
+          name: "Contact",          id: "contact"},
       ]}
       brandName="Zaya & Ryan’s"
     />
@@ -61,41 +51,26 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroBillboardGallery
       background={{
-        variant: "radial-gradient",
-      }}
+        variant: "radial-gradient"}}
       title="Abuja’s Premium Destination for Dining & Vibes"
       description="Experience luxury meals, signature cocktails, sports lounge excitement, and unforgettable nights at Zaya & Ryan’s."
       buttons={[
         {
-          text: "Reserve a Table",
-          href: "#reservation",
-        },
+          text: "Reserve a Table",          href: "#reservation"},
         {
-          text: "View Menu",
-          href: "#menu",
-        },
+          text: "View Menu",          href: "#menu"},
       ]}
       mediaItems={[
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg?_wi=1",
-          imageAlt: "Luxury dining setting",
-        },
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg",          imageAlt: "Luxury dining setting"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp4fib0v.jpg?_wi=1",
-          imageAlt: "Cocktail bar ambiance",
-        },
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp4fib0v.jpg",          imageAlt: "Cocktail bar ambiance"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp5j928a.jpg?_wi=1",
-          imageAlt: "Sports lounge view",
-        },
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp5j928a.jpg",          imageAlt: "Sports lounge view"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-hetx5j2p.jpg?_wi=1",
-          imageAlt: "Chef-prepared signature meal",
-        },
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-hetx5j2p.jpg",          imageAlt: "Chef-prepared signature meal"},
         {
-          imageSrc: "http://img.b2bpic.net/free-photo/dining-sitting-furniture-set-cafe-restaurant-with-light-colors-big-windows_114579-1522.jpg?_wi=1",
-          imageAlt: "Modern interior design",
-        },
+          imageSrc: "http://img.b2bpic.net/free-photo/dining-sitting-furniture-set-cafe-restaurant-with-light-colors-big-windows_114579-1522.jpg",          imageAlt: "Modern interior design"},
       ]}
       mediaAnimation="slide-up"
     />
@@ -109,7 +84,7 @@ export default function LandingPage() {
       description="Zaya & Ryan’s blends upscale dining with vibrant lounge energy to create one of Abuja’s most exciting destinations."
       subdescription="From brunch dates to late-night celebrations, every visit is designed to impress."
       icon={Sparkles}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg?_wi=2"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg"
       mediaAnimation="slide-up"
     />
   </div>
@@ -121,52 +96,34 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Fine Dining",
-          description: "Signature steaks, seafood, pasta, chef-crafted dishes.",
-          items: [
+          title: "Fine Dining",          description: "Signature steaks, seafood, pasta, chef-crafted dishes.",          items: [
             {
               icon: Utensils,
-              text: "Curated Menu",
-            },
+              text: "Curated Menu"},
           ],
           reverse: false,
           media: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp4fib0v.jpg?_wi=2",
-          },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg?_wi=3",
-          imageAlt: "User provided image",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp4fib0v.jpg"},
         },
         {
-          title: "Lounge & Sports",
-          description: "Watch live matches in style with premium ambiance.",
-          items: [
+          title: "Lounge & Sports",          description: "Watch live matches in style with premium ambiance.",          items: [
             {
               icon: Tv,
-              text: "Live Coverage",
-            },
+              text: "Live Coverage"},
           ],
           reverse: true,
           media: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp5j928a.jpg?_wi=2",
-          },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-hetx5j2p.jpg?_wi=2",
-          imageAlt: "User provided image",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp5j928a.jpg"},
         },
         {
-          title: "Celebrate Moments",
-          description: "Birthdays, date nights, business dinners, group hangouts.",
-          items: [
+          title: "Celebrate Moments",          description: "Birthdays, date nights, business dinners, group hangouts.",          items: [
             {
               icon: PartyPopper,
-              text: "VIP Service",
-            },
+              text: "VIP Service"},
           ],
           reverse: false,
           media: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-wqtk7p0h.jpg?_wi=1",
-          },
-          imageSrc: "http://img.b2bpic.net/free-photo/dining-sitting-furniture-set-cafe-restaurant-with-light-colors-big-windows_114579-1522.jpg?_wi=2",
-          imageAlt: "User provided image",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-wqtk7p0h.jpg"},
         },
       ]}
       title="Unforgettable Experiences"
@@ -182,41 +139,17 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "1",
-          name: "Tomahawk Steak",
-          price: "₦133,500",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg?_wi=4",
-        },
+          id: "1",          name: "Tomahawk Steak",          price: "₦133,500",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg"},
         {
-          id: "2",
-          name: "Boss-Man Combo Platter",
-          price: "₦159,000",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp4fib0v.jpg?_wi=3",
-        },
+          id: "2",          name: "Boss-Man Combo Platter",          price: "₦159,000",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp4fib0v.jpg"},
         {
-          id: "3",
-          name: "Chicken Alfredo",
-          price: "₦28,000",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp5j928a.jpg?_wi=3",
-        },
+          id: "3",          name: "Chicken Alfredo",          price: "₦28,000",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp5j928a.jpg"},
         {
-          id: "4",
-          name: "Grilled Salmon",
-          price: "₦52,000",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-hetx5j2p.jpg?_wi=3",
-        },
+          id: "4",          name: "Grilled Salmon",          price: "₦52,000",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-hetx5j2p.jpg"},
         {
-          id: "5",
-          name: "Jolly Combo Platter",
-          price: "₦75,000",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-wqtk7p0h.jpg?_wi=2",
-        },
+          id: "5",          name: "Jolly Combo Platter",          price: "₦75,000",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-wqtk7p0h.jpg"},
         {
-          id: "6",
-          name: "Challenge Burger",
-          price: "₦80,000",
-          imageSrc: "http://img.b2bpic.net/free-photo/dining-sitting-furniture-set-cafe-restaurant-with-light-colors-big-windows_114579-1522.jpg?_wi=3",
-        },
+          id: "6",          name: "Challenge Burger",          price: "₦80,000",          imageSrc: "http://img.b2bpic.net/free-photo/dining-sitting-furniture-set-cafe-restaurant-with-light-colors-big-windows_114579-1522.jpg"},
       ]}
       title="Signature Menu"
       description="Bold flavors designed for the discerning palate."
@@ -231,25 +164,13 @@ export default function LandingPage() {
       useInvertedBackground={false}
       metrics={[
         {
-          id: "1",
-          value: "Premium",
-          title: "Atmosphere",
-          description: "Elegant luxury interiors",
-          icon: Star,
+          id: "1",          value: "Premium",          title: "Atmosphere",          description: "Elegant luxury interiors",          icon: Star,
         },
         {
-          id: "2",
-          value: "Chef",
-          title: "Specials",
-          description: "Masterfully crafted cuisine",
-          icon: Award,
+          id: "2",          value: "Chef",          title: "Specials",          description: "Masterfully crafted cuisine",          icon: Award,
         },
         {
-          id: "3",
-          value: "Prime",
-          title: "Location",
-          description: "Wuse II Central Abuja",
-          icon: MapPin,
+          id: "3",          value: "Prime",          title: "Location",          description: "Wuse II Central Abuja",          icon: MapPin,
         },
       ]}
       title="Why Choose Us"
@@ -265,25 +186,15 @@ export default function LandingPage() {
       author="Sarah Johnson"
       avatars={[
         {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg",
-          alt: "Reviewer",
-        },
+          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg",          alt: "Reviewer"},
         {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp4fib0v.jpg",
-          alt: "Reviewer",
-        },
+          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp4fib0v.jpg",          alt: "Reviewer"},
         {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp5j928a.jpg",
-          alt: "Reviewer",
-        },
+          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-xp5j928a.jpg",          alt: "Reviewer"},
         {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-hetx5j2p.jpg",
-          alt: "Reviewer",
-        },
+          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-hetx5j2p.jpg",          alt: "Reviewer"},
         {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-wqtk7p0h.jpg",
-          alt: "Reviewer",
-        },
+          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846531-wqtk7p0h.jpg",          alt: "Reviewer"},
       ]}
       ratingAnimation="slide-up"
       avatarsAnimation="slide-up"
@@ -296,20 +207,11 @@ export default function LandingPage() {
       useInvertedBackground={false}
       faqs={[
         {
-          id: "1",
-          title: "Where are you located?",
-          content: "63 Adetokunbo Ademola Crescent, Wuse II, Abuja.",
-        },
+          id: "1",          title: "Where are you located?",          content: "63 Adetokunbo Ademola Crescent, Wuse II, Abuja."},
         {
-          id: "2",
-          title: "Do you accept reservations?",
-          content: "Yes, we recommend booking in advance, especially on weekends.",
-        },
+          id: "2",          title: "Do you accept reservations?",          content: "Yes, we recommend booking in advance, especially on weekends."},
         {
-          id: "3",
-          title: "Are you open for events?",
-          content: "Absolutely, we cater to birthdays, business dinners, and group hangouts.",
-        },
+          id: "3",          title: "Are you open for events?",          content: "Absolutely, we cater to birthdays, business dinners, and group hangouts."},
       ]}
       title="Gallery & Info"
       description="Visual highlights and key information."
@@ -324,15 +226,8 @@ export default function LandingPage() {
       useInvertedBackground={false}
       plans={[
         {
-          id: "1",
-          badge: "Elite",
-          price: "Reserve",
-          subtitle: "Premium Table",
-          features: [
-            "Concierge Booking",
-            "Best View",
-            "VIP Service",
-          ],
+          id: "1",          badge: "Elite",          price: "Reserve",          subtitle: "Premium Table",          features: [
+            "Concierge Booking",            "Best View",            "VIP Service"],
         },
       ]}
       title="Reserve Your Table"
@@ -347,19 +242,13 @@ export default function LandingPage() {
       description="We are ready to assist you with your booking."
       inputs={[
         {
-          name: "name",
-          type: "text",
-          placeholder: "Your Name",
-          required: true,
+          name: "name",          type: "text",          placeholder: "Your Name",          required: true,
         },
         {
-          name: "email",
-          type: "email",
-          placeholder: "Your Email",
-          required: true,
+          name: "email",          type: "email",          placeholder: "Your Email",          required: true,
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg?_wi=5"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3CxQZqI9CTDF7gNOpJmsgcX8aJT/uploaded-1777324846530-r2vnkp3g.jpg"
     />
   </div>
 
@@ -368,29 +257,19 @@ export default function LandingPage() {
       logoText="Zaya & Ryan’s"
       columns={[
         {
-          title: "Explore",
-          items: [
+          title: "Explore",          items: [
             {
-              label: "Menu",
-              href: "#menu",
-            },
+              label: "Menu",              href: "#menu"},
             {
-              label: "About",
-              href: "#about",
-            },
+              label: "About",              href: "#about"},
           ],
         },
         {
-          title: "Contact",
-          items: [
+          title: "Contact",          items: [
             {
-              label: "0916 899 6280",
-              href: "tel:09168996280",
-            },
+              label: "0916 899 6280",              href: "tel:09168996280"},
             {
-              label: "Wuse II, Abuja",
-              href: "#",
-            },
+              label: "Wuse II, Abuja",              href: "#"},
           ],
         },
       ]}
